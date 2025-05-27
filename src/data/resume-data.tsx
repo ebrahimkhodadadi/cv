@@ -170,6 +170,20 @@ export const RESUME_DATA = {
         label: "RSA",
         href: "https://github.com/ebrahimkhodadadi/RSACryptoSystem",
       },
-    }
+    },
+    {
+      "title": "MiniSource",
+      "techStack": [
+        "Golang",
+        "Microservices",
+        "Open Source"
+      ],
+      "description": "Contributed to MiniSource, an open-source collection of useful microservices implemented in Go. Focused on building efficient and reusable components, and participated in code reviews, testing, and documentation to ensure high-quality contributions.",
+      "logo": "MiniSourceLogo",
+      "link": {
+        "label": "GitHub Repository",
+        "href": "https://github.com/minisource"
+      }
+    }    
   ],
 } as const;
